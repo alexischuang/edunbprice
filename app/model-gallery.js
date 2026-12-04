@@ -258,6 +258,12 @@ window.modelGalleryMap = {
     "/laptop-images/model-gallery/S3607CA-0182G225H/03.webp",
     "/laptop-images/model-gallery/S3607CA-0182G225H/04.webp"
   ],
+  "UX3607OA-0022D94100": [
+    "/laptop-images/model-gallery/UX3607OA-0022D94100/01.webp",
+    "/laptop-images/model-gallery/UX3607OA-0022D94100/02.webp",
+    "/laptop-images/model-gallery/UX3607OA-0022D94100/03.webp",
+    "/laptop-images/model-gallery/UX3607OA-0022D94100/04.webp"
+  ],
   "UX3607OA-0032D94100": [
     "/laptop-images/model-gallery/UX3607OA-0032D94100/01.webp",
     "/laptop-images/model-gallery/UX3607OA-0032D94100/02.webp",
@@ -485,17 +491,17 @@ window.modelGalleryMap = {
     "/laptop-images/model-gallery/G835LXG-0181A290HX-NBLM/03.webp",
     "/laptop-images/model-gallery/G835LXG-0181A290HX-NBLM/04.webp"
   ],
-  "G835LXG-0081A290HX-NBLM": [
-    "/laptop-images/model-gallery/G835LXG-0081A290HX-NBLM/01.webp",
-    "/laptop-images/model-gallery/G835LXG-0081A290HX-NBLM/02.webp",
-    "/laptop-images/model-gallery/G835LXG-0081A290HX-NBLM/03.webp",
-    "/laptop-images/model-gallery/G835LXG-0081A290HX-NBLM/04.webp"
-  ],
   "G815LW-0071G290HX-NBLM": [
     "/laptop-images/model-gallery/G815LW-0071G290HX-NBLM/01.webp",
     "/laptop-images/model-gallery/G815LW-0071G290HX-NBLM/02.webp",
     "/laptop-images/model-gallery/G815LW-0071G290HX-NBLM/03.webp",
     "/laptop-images/model-gallery/G815LW-0071G290HX-NBLM/04.webp"
+  ],
+  "GU606AR-0058I386H-NBLO": [
+    "/laptop-images/model-gallery/GU606AR-0058I386H-NBLO/01.webp",
+    "/laptop-images/model-gallery/GU606AR-0058I386H-NBLO/02.webp",
+    "/laptop-images/model-gallery/GU606AR-0058I386H-NBLO/03.webp",
+    "/laptop-images/model-gallery/GU606AR-0058I386H-NBLO/04.webp"
   ],
   "GU405AR-0028H386H-NBLO": [
     "/laptop-images/model-gallery/GU405AR-0028H386H-NBLO/01.webp",
@@ -581,28 +587,10 @@ window.modelGalleryMap = {
     "/laptop-images/model-gallery/FA808UH-0021A260H/03.webp",
     "/laptop-images/model-gallery/FA808UH-0021A260H/04.webp"
   ],
-  "FA608UHI-0061A260H": [
-    "/laptop-images/model-gallery/FA608UHI-0061A260H/01.webp",
-    "/laptop-images/model-gallery/FA608UHI-0061A260H/02.webp",
-    "/laptop-images/model-gallery/FA608UHI-0061A260H/03.webp",
-    "/laptop-images/model-gallery/FA608UHI-0061A260H/04.webp"
-  ],
   "FA506NCG-0202B155H": [
     "/laptop-images/model-gallery/FA506NCG-0202B155H/01.webp",
     "/laptop-images/model-gallery/FA506NCG-0202B155H/02.webp",
     "/laptop-images/model-gallery/FA506NCG-0202B155H/03.webp",
     "/laptop-images/model-gallery/FA506NCG-0202B155H/04.webp"
-  ],
-  "ALLY-RC73XA-0031AZ2E": [
-    "/laptop-images/model-gallery/ALLY-RC73XA-0031AZ2E/01.webp",
-    "/laptop-images/model-gallery/ALLY-RC73XA-0031AZ2E/02.webp",
-    "/laptop-images/model-gallery/ALLY-RC73XA-0031AZ2E/03.webp",
-    "/laptop-images/model-gallery/ALLY-RC73XA-0031AZ2E/04.webp"
-  ],
-  "ALLY-RC73YA-0021WZZ1": [
-    "/laptop-images/model-gallery/ALLY-RC73YA-0021WZZ1/01.webp",
-    "/laptop-images/model-gallery/ALLY-RC73YA-0021WZZ1/02.webp",
-    "/laptop-images/model-gallery/ALLY-RC73YA-0021WZZ1/03.webp",
-    "/laptop-images/model-gallery/ALLY-RC73YA-0021WZZ1/04.webp"
   ]
 };

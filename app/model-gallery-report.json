@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-02T12:09:35.748Z",
+  "generatedAt": "2026-12-04T06:46:57.418Z",
   "sourceRoot": "D:\\校園筆電寢具專案\\ASUS\\202605PIC",
-  "totalModels": 102,
-  "matchedModels": 102,
+  "totalModels": 115,
+  "matchedModels": 100,
   "maxImages": 4,
   "report": [
     {
@@ -200,6 +200,12 @@
       ]
     },
     {
+      "model": "S5652MA-0102G304",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
+    },
+    {
       "model": "S5452MA-0072G350",
       "matched": 4,
       "exported": 4,
@@ -266,6 +272,12 @@
       ]
     },
     {
+      "model": "UX3480AA-0240B355",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
+    },
+    {
       "model": "UX3480AA-0052B355",
       "matched": 4,
       "exported": 4,
@@ -277,6 +289,12 @@
       ]
     },
     {
+      "model": "UX3480AA-0042P355",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
+    },
+    {
       "model": "UX3480AA-0022B325",
       "matched": 4,
       "exported": 4,
@@ -286,6 +304,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UX3480AA-0022B325極地藍\\P7.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UX3480AA-0022B325極地藍\\P8.jpg"
       ]
+    },
+    {
+      "model": "UX3480AA-0032P325",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "UM5606GA-0052G445H",
@@ -308,6 +332,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UM5606GA-0062W445H暖煦白\\Zenbook S16_UM5606GA_Product photo_3W_Scandinavian White_10.png",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UM5606GA-0062W445H暖煦白\\Zenbook S16_UM5606GA_Product photo_3W_Scandinavian White_13.jpg"
       ]
+    },
+    {
+      "model": "UX3480KA-0166B330",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "UM3406GA-0042K430H",
@@ -485,6 +515,17 @@
       ]
     },
     {
+      "model": "UX3607OA-0022D94100",
+      "matched": 4,
+      "exported": 4,
+      "sources": [
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UX3607OA-0022D94100_沙暮金\\Zenbook A16_UX3607_Product photo_2D_Zabriskie Beige_03.jpg",
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UX3607OA-0022D94100_沙暮金\\Zenbook A16_UX3607_Product photo_2D_Zabriskie Beige_07.jpg",
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UX3607OA-0022D94100_沙暮金\\Zenbook A16_UX3607_Product photo_2D_Zabriskie Beige_09.jpg",
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\UX3607OA-0022D94100_沙暮金\\Zenbook A16_UX3607_Product photo_2D_Zabriskie Beige_10.jpg"
+      ]
+    },
+    {
       "model": "UX3607OA-0032D94100",
       "matched": 11,
       "exported": 4,
@@ -604,6 +645,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S5608QA-0158G26101夜幕灰\\P3.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S5608QA-0158G26101夜幕灰\\P4.jpg"
       ]
+    },
+    {
+      "model": "S5608QA-0168B26101",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "S5608QA-0128B26101",
@@ -727,6 +774,12 @@
       ]
     },
     {
+      "model": "H7607BA-0062KN1X20",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
+    },
+    {
       "model": "H7407BA-1288KN1X20",
       "matched": 4,
       "exported": 4,
@@ -747,6 +800,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\H7407BA-1688WN1X20皓月銀\\ASUS ProArt P14_H7407_Product photo_White_07_2400x2400.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\H7407BA-1688WN1X20皓月銀\\ASUS ProArt P14_H7407_Product photo_White_08_2400x2400.jpg"
       ]
+    },
+    {
+      "model": "H7407BA-0060KN1X20",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "H7606WX-8888KHX370",
@@ -780,6 +839,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\HN7306EA-0033K395曜夜黑\\ASUS ProArt PX13 GoPro_Product photo_Black_13_2400x2400.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\HN7306EA-0033K395曜夜黑\\ASUS ProArt PX13 GoPro_Product photo_Black_15_2400x2400_001.jpg"
       ]
+    },
+    {
+      "model": "HT7407NA-0666K88100",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "HT7407NA-0033K88100",
@@ -902,17 +967,6 @@
       ]
     },
     {
-      "model": "G835LXG-0081A290HX-NBLM",
-      "matched": 12,
-      "exported": 4,
-      "sources": [
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G835LXG-0081A290HX-NBLM闇夜黑\\03_SCAR_New_18_2026_Web_L.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G835LXG-0081A290HX-NBLM闇夜黑\\03_SCAR_New_18_2026_Web.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G835LXG-0081A290HX-NBLM闇夜黑\\04_SCAR_New_18_2026_Web_L.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G835LXG-0081A290HX-NBLM闇夜黑\\04_SCAR_New_18_2026_Web.jpg"
-      ]
-    },
-    {
       "model": "G815LW-0071G290HX-NBLM",
       "matched": 4,
       "exported": 4,
@@ -921,6 +975,17 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G815LW-0071G290HX-NBLM 電光綠\\02_GR_New_18_L.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G815LW-0071G290HX-NBLM 電光綠\\05_GR_New_18_L.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G815LW-0071G290HX-NBLM 電光綠\\11_GR_New_18_L.jpg"
+      ]
+    },
+    {
+      "model": "GU606AR-0058I386H-NBLO",
+      "matched": 4,
+      "exported": 4,
+      "sources": [
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\GU606AR-0058I386H-NBLO日蝕灰\\Zephyrus G16_MB1_grey_AL_KBL_11.png",
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\GU606AR-0058I386H-NBLO日蝕灰\\Zephyrus G16_MB1_grey_KBL_01.png",
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\GU606AR-0058I386H-NBLO日蝕灰\\Zephyrus G16_MB1_grey_KBL_04.png",
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\GU606AR-0058I386H-NBLO日蝕灰\\Zephyrus G16_MB1_grey_KBL_05.png"
       ]
     },
     {
@@ -944,6 +1009,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G815LP-0071C290HX-NBL幻潮黑\\10_G_New_18_L.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\G815LP-0071C290HX-NBL幻潮黑\\12_G_New_18.jpg"
       ]
+    },
+    {
+      "model": "FX610JM-0151D14450HX",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "FX610JH-0031D14450HX",
@@ -977,6 +1048,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FX707VJB-0032A210H月影灰\\11_FX707_B [最大闊度 2400 最大高度 1800].jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FX707VJB-0032A210H月影灰\\19_FX707 [最大闊度 2400 最大高度 1800]_001.jpg"
       ]
+    },
+    {
+      "model": "FX607VJG-0123A205H",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "G614PR-0074C8940HX-NBL",
@@ -1078,17 +1155,6 @@
       ]
     },
     {
-      "model": "FA608UHI-0061A260H",
-      "matched": 18,
-      "exported": 4,
-      "sources": [
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA608UHI-0061A260H御鐵灰\\ASUS_TUF_-GAMING_F16_18.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA608UHI-0061A260H御鐵灰\\ASUS_TUF_-GAMING_F16_20.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA608UHI-0061A260H御鐵灰\\ASUS_TUF_-GAMING_F16_22.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA608UHI-0061A260H御鐵灰\\ASUS_TUF_-GAMING_F16_24.jpg"
-      ]
-    },
-    {
       "model": "FA506NCG-0202B155H",
       "matched": 4,
       "exported": 4,
@@ -1100,26 +1166,28 @@
       ]
     },
     {
-      "model": "ALLY-RC73XA-0031AZ2E",
-      "matched": 4,
-      "exported": 4,
-      "sources": [
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73XA-0031AZ2E黑色\\ROG_RC73_01.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73XA-0031AZ2E黑色\\ROG_RC73_02.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73XA-0031AZ2E黑色\\ROG_RC73_10.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73XA-0031AZ2E黑色\\ROG_RC73_12.jpg"
-      ]
+      "model": "FA401EA-0171A388H",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
-      "model": "ALLY-RC73YA-0021WZZ1",
-      "matched": 4,
-      "exported": 4,
-      "sources": [
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73YA-0021WZZ1白色\\ROG_RC73_01.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73YA-0021WZZ1白色\\ROG_RC73_02.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73YA-0021WZZ1白色\\ROG_RC73_08.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\ALLY-RC73YA-0021WZZ1白色\\ROG_RC73_10.jpg"
-      ]
+      "model": "FA401EA-0141A388H",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
+    },
+    {
+      "model": "ALLY-RC74XA-0021AZ2E-BDL",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
+    },
+    {
+      "model": "ALLY-RC74XA-0041AZ2E",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T07:36:17.582Z",
+  "generatedAt": "2026-12-14T08:09:52.998Z",
   "sourceRoot": "D:\\校園筆電寢具專案\\ASUS\\202605PIC",
-  "totalModels": 115,
+  "totalModels": 116,
   "matchedModels": 115,
   "maxImages": 4,
   "report": [
@@ -1219,6 +1219,12 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA506NCG-0202B155H曜石黑\\11-FX506_L.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA506NCG-0202B155H曜石黑\\21-FX506.jpg"
       ]
+    },
+    {
+      "model": "FA401EA-0181C388H",
+      "matched": 0,
+      "exported": 0,
+      "sources": []
     },
     {
       "model": "FA401EA-0171A388H",

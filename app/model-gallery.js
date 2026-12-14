@@ -659,6 +659,9 @@ window.modelGalleryMap = {
     "/laptop-images/model-gallery/FA506NCG-0202B155H/03.webp",
     "/laptop-images/model-gallery/FA506NCG-0202B155H/04.webp"
   ],
+  "FA401EA-0181C388H": [
+    "/laptop-images/model-gallery/FA401EA-0181C388H/01.webp"
+  ],
   "FA401EA-0171A388H": [
     "/laptop-images/model-gallery/FA401EA-0171A388H/01.webp",
     "/laptop-images/model-gallery/FA401EA-0171A388H/02.webp",

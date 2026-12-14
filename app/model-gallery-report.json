@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T08:09:52.998Z",
+  "generatedAt": "2026-12-14T08:18:58.252Z",
   "sourceRoot": "D:\\校園筆電寢具專案\\ASUS\\202605PIC",
   "totalModels": 116,
-  "matchedModels": 115,
+  "matchedModels": 116,
   "maxImages": 4,
   "report": [
     {
@@ -1222,9 +1222,11 @@
     },
     {
       "model": "FA401EA-0181C388H",
-      "matched": 0,
-      "exported": 0,
-      "sources": []
+      "matched": 1,
+      "exported": 1,
+      "sources": [
+        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\FA401EA-0181C388H月光銀\\retailer-fa401ea-02.jpg"
+      ]
     },
     {
       "model": "FA401EA-0171A388H",

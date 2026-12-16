@@ -282,12 +282,6 @@ window.modelGalleryMap = {
     "/laptop-images/model-gallery/UX8407AA-0103I378H/03.webp",
     "/laptop-images/model-gallery/UX8407AA-0103I378H/04.webp"
   ],
-  "S3607CA-0182G225H": [
-    "/laptop-images/model-gallery/S3607CA-0182G225H/01.webp",
-    "/laptop-images/model-gallery/S3607CA-0182G225H/02.webp",
-    "/laptop-images/model-gallery/S3607CA-0182G225H/03.webp",
-    "/laptop-images/model-gallery/S3607CA-0182G225H/04.webp"
-  ],
   "UX3607OA-0022D94100": [
     "/laptop-images/model-gallery/UX3607OA-0022D94100/01.webp",
     "/laptop-images/model-gallery/UX3607OA-0022D94100/02.webp",
@@ -371,12 +365,6 @@ window.modelGalleryMap = {
     "/laptop-images/model-gallery/S5608QA-0128B26101/02.webp",
     "/laptop-images/model-gallery/S5608QA-0128B26101/03.webp",
     "/laptop-images/model-gallery/S5608QA-0128B26101/04.webp"
-  ],
-  "S3607NA-0062B88100": [
-    "/laptop-images/model-gallery/S3607NA-0062B88100/01.webp",
-    "/laptop-images/model-gallery/S3607NA-0062B88100/02.webp",
-    "/laptop-images/model-gallery/S3607NA-0062B88100/03.webp",
-    "/laptop-images/model-gallery/S3607NA-0062B88100/04.webp"
   ],
   "S3607QA-0042G26100": [
     "/laptop-images/model-gallery/S3607QA-0042G26100/01.webp",

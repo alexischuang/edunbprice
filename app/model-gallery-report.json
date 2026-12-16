@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T08:18:58.252Z",
+  "generatedAt": "2026-12-16T06:29:48.186Z",
   "sourceRoot": "D:\\校園筆電寢具專案\\ASUS\\202605PIC",
-  "totalModels": 116,
-  "matchedModels": 116,
+  "totalModels": 114,
+  "matchedModels": 114,
   "maxImages": 4,
   "report": [
     {
@@ -529,17 +529,6 @@
       ]
     },
     {
-      "model": "S3607CA-0182G225H",
-      "matched": 4,
-      "exported": 4,
-      "sources": [
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607CA-0182G225H夜幕灰\\ASUS Vivobook S16_S3607CA_VA_Product photo_2G_Matte Gray_03_2400x2400_001.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607CA-0182G225H夜幕灰\\ASUS Vivobook S16_S3607CA_VA_Product photo_2G_Matte Gray_05_2400x2400_001.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607CA-0182G225H夜幕灰\\ASUS Vivobook S16_S3607CA_VA_Product photo_2G_Matte Gray_09_2400x2400_001.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607CA-0182G225H夜幕灰\\ASUS Vivobook S16_S3607CA_VA_Product photo_2G_Matte Gray_10_2400x2400_001.jpg"
-      ]
-    },
-    {
       "model": "UX3607OA-0022D94100",
       "matched": 4,
       "exported": 4,
@@ -691,17 +680,6 @@
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S5608QA-0128B26101率性藍\\P6.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S5608QA-0128B26101率性藍\\P7.jpg",
         "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S5608QA-0128B26101率性藍\\P8.jpg"
-      ]
-    },
-    {
-      "model": "S3607NA-0062B88100",
-      "matched": 4,
-      "exported": 4,
-      "sources": [
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607NA-0062B88100_迷霧藍\\ASUS Vivobook S16_S3607NA_Product photo_2B_Mist Blue_03_001.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607NA-0062B88100_迷霧藍\\ASUS Vivobook S16_S3607NA_Product photo_2B_Mist Blue_07_001.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607NA-0062B88100_迷霧藍\\ASUS Vivobook S16_S3607NA_Product photo_2B_Mist Blue_09_001.jpg",
-        "..\\..\\校園筆電寢具專案\\ASUS\\202605PIC\\S3607NA-0062B88100_迷霧藍\\ASUS Vivobook S16_S3607NA_Product photo_2B_Mist Blue_10_001.jpg"
       ]
     },
     {

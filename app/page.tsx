@@ -618,10 +618,6 @@ export default function HomePage() {
               <span>{desktopSearchActive ? "搜尋命中" : "所有機型"}</span>
               <strong>{desktopSearchActive ? filtered.length : laptops.length}</strong>
             </div>
-            <div className="summary-stat">
-              <span>價格切換</span>
-              <strong>{showEducationPrice ? "顯示" : "隱藏"}</strong>
-            </div>
           </div>
         </section>
 

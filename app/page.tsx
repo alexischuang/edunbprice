@@ -416,6 +416,9 @@ export default function HomePage() {
     <main className="site-shell">
       <div className="page-frame">
         <div className="topbar">
+          <span className="catalog-updated" aria-label="資料更新日期">
+            資料更新：2026/12/22
+          </span>
           <div className="topbar-links desktop-only">
             <Link className="link-pill" href="/compare">
               多機比較

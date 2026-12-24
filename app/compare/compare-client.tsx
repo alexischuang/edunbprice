@@ -117,7 +117,6 @@ export default function CompareClient() {
 
           <div className="compare-chip-row">
             <span className="compare-chip">{selected.length} 台機型</span>
-            <span className="compare-chip">{showEducationPrice ? "教育價顯示" : "教育價隱藏"}</span>
           </div>
         </section>
 

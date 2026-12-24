@@ -8,6 +8,10 @@ const excelPath =
   "D:\\校園筆電寢具專案\\ASUS\\0814.xlsx";
 const dataPath = path.join(root, "app", "laptop-data.ts");
 const marker = "export const laptops: Laptop[] = ";
+const sourceDate = path.basename(excelPath).match(/(20\d{6})/)?.[1] ?? "";
+const catalogUpdatedAt = sourceDate
+  ? `${sourceDate.slice(0, 4)}/${sourceDate.slice(4, 6)}/${sourceDate.slice(6, 8)}`
+  : "";
 
 function normalizeText(value) {
   return String(value ?? "")
@@ -322,6 +326,8 @@ async function main() {
     "  valueScore: number;",
     "  searchText: string;",
     "};",
+    "",
+    `export const catalogUpdatedAt = ${JSON.stringify(catalogUpdatedAt)};`,
     "",
     "export const laptops: Laptop[] = ",
     JSON.stringify(laptops, null, 2),

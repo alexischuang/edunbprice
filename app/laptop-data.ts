@@ -35,7 +35,10 @@ export type Laptop = {
   searchText: string;
 };
 
-export const laptops: Laptop[] = [
+export const catalogUpdatedAt = "2026/12/24";
+
+export const laptops: Laptop[] = 
+[
   {
     "id": "laptop-059",
     "barcode": "4711636549226",
@@ -5697,4 +5700,5 @@ export const laptops: Laptop[] = [
     "valueScore": 21,
     "searchText": "ally rc74xa 0041az2e ally rc74xa 0041az2e 黑色電競掌機 ryzen ai z2 extreme 24g 1tb 7 4吋 fhd oled 120hz w11 ally amd ryzen ai z2 extreme processor 2 0ghz 24mb cache up to 5 0ghz 8 cores 16 threads amd xdna npu up to 50tops 24gb lpddr5x on board 1tb pcie 4 0 nvme m 2 ssd 2280 amd radeon 890m graphics 7 4吋 fhd 1920 x 1080 16 9 oled 觸控 120hz 600nits sdr 1400nits hdr 100 dci p3 freesync premium pro gorilla glass 756 g 兩年保固 68w type c ac adapter 4711636753470 ai 加速 獨顯效能 oled 輕薄便攜 大螢幕 ai 加速 獨顯效能 oled 輕薄便攜 大螢幕 study office gaming creator"
   }
-];
+]
+;

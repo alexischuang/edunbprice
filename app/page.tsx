@@ -27,7 +27,7 @@ import {
   getModelDisplayName,
 } from "./catalog";
 import { useCatalog } from "./catalog-client";
-import { laptops as fallbackLaptops, type Laptop } from "./laptop-data";
+import { catalogUpdatedAt, laptops as fallbackLaptops, type Laptop } from "./laptop-data";
 
 type SortMode = "match" | "price" | "saving" | "performance" | "value";
 type MobileGpuMode = "all" | "igpu" | "dgpu";
@@ -417,7 +417,7 @@ export default function HomePage() {
       <div className="page-frame">
         <div className="topbar">
           <span className="catalog-updated" aria-label="資料更新日期">
-            資料更新：2026/12/22
+            資料更新：{catalogUpdatedAt}
           </span>
           <div className="topbar-links desktop-only">
             <Link className="link-pill" href="/compare">
